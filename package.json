@@ -1,0 +1,28 @@
+{
+  "name": "@send2api/spec",
+  "version": "1.0.0",
+  "description": "The Send2Api flow format: types, JSON Schema and validator.",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist",
+    "schema",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@cfworker/json-schema": "^4.1.6",
+    "liquidjs": "^10.30.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/send2api/spec.git"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    },
+    "./schema.json": "./schema/flow.schema.json"
+  }
+}
