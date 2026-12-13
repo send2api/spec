@@ -1,6 +1,6 @@
 {
   "name": "@send2api/spec",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "The Send2Api flow format: types, JSON Schema and validator.",
   "license": "MIT",
   "type": "module",

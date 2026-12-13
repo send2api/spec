@@ -82,7 +82,7 @@ On top of standard Liquid filters, flows can use:
 
 ## Credentials
 
-A flow names credentials by id, such as `"auth": { "credential": "cred_crm" }`, and never holds secrets. A runner looks up the id in its own store and adds the key, token or password to the request.
+A flow names credentials by id, such as `"auth": { "credential": "cred_crm" }`, and doesn't contain secrets. A runner looks up the id in its own store and adds the key, token or password to the request.
 
 ## Fields only Send2Api uses
 
